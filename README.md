@@ -34,7 +34,7 @@ The starter CLI (`openshield_audit.py`) uses only Python's standard library and 
 
 ### Run an Audit
 ```bash
-git clone https://github.com<your-username>/openshield-audit.git
+git clone https://github.com/stevkrw1/openshield-audit.git
 cd openshield-audit
 python3 openshield_audit.py example.org
 ```
