@@ -16,7 +16,7 @@ Instead of generating overwhelming enterprise CVE logs, OpenShield Audit runs no
 
 ---
 
-## Current Prototype Features (`v0.1.0-alpha`)
+## Current Prototype Features (`v0.2.0-alpha`)
 
 The starter CLI (`openshield_audit.py`) uses only Python's standard library and performs four baseline external infrastructure checks:
 
